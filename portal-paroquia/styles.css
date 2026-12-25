@@ -54,3 +54,28 @@
 .hero-content {
   z-index: 2;
 }
+/* Ajuste exclusivo para celulares */
+@media (max-width: 700px) {
+  .hero {
+    padding-bottom: 300px;
+  }
+
+  .hero-image {
+    width: 270px;
+    height: 290px;
+    right: 50%;
+    top: auto;
+    bottom: 5px;
+    transform: translateX(50%);
+    object-fit: contain;
+  }
+
+  .hero:after {
+    width: 280px;
+    height: 280px;
+    right: 50%;
+    top: auto;
+    bottom: 10px;
+    transform: translateX(50%);
+  }
+}
