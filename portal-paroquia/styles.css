@@ -18,3 +18,10 @@
   background-position: center;
   background-repeat: no-repeat;
 }
+/* Permite quebra de linha nos textos */
+.schedule-card p,
+.community-info p,
+.news-content p,
+.hero-content > p {
+  white-space: pre-line;
+}
