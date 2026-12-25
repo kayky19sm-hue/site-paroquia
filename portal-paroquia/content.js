@@ -20,7 +20,7 @@ const conteudo = {
   secretariaTitulo: "Atendimento paroquial",
   secretariaHorario: "Terça a Sexta-Feira: 08h00 Às 11h30 e 13h30 às 17h30 \nSábados: 08h Às 12h",
   contatoTitulo: "Telefone e WhatsApp",
-  contatoInfo: "61 3376-1423",
+  contatoInfo: "(61) 3376-1423",
 
   // Fotos: envie as imagens para a pasta assets e informe o nome do arquivo.
   imagemMatriz: "",
