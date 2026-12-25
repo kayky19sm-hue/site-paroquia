@@ -33,3 +33,23 @@
   display: block;
   margin-top: 8px;
 }
+/* Imagem de Nossa Senhora no destaque inicial */
+.hero:after {
+  z-index: 0;
+}
+
+.hero-image {
+  position: absolute;
+  z-index: 1;
+  right: 9%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: min(36vw, 440px);
+  height: 500px;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 20px #00000025);
+}
+
+.hero-content {
+  z-index: 2;
+}
