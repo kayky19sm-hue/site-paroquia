@@ -18,14 +18,13 @@
   background-position: center;
   background-repeat: no-repeat;
 }
+
 /* Permite quebra de linha nos textos */
 .schedule-card p,
+.schedule-placeholder,
 .community-info p,
 .news-content p,
-.hero-content > p {
-  white-space: pre-line;
- /* Exibe as quebras de linha dos horários e endereços */
-.schedule-placeholder,
+.hero-content > p,
 .contact-row p {
   white-space: pre-line;
 }
