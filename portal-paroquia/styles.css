@@ -24,4 +24,8 @@
 .news-content p,
 .hero-content > p {
   white-space: pre-line;
+ /* Exibe as quebras de linha dos horários e endereços */
+.schedule-placeholder,
+.contact-row p {
+  white-space: pre-line;
 }
