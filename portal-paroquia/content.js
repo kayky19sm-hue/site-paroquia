@@ -14,7 +14,7 @@ const conteudo = {
   celebracoesIntro: "Reúna sua família e venha celebrar conosco. Consulte os horários oficiais antes de se programar.",
   missaTitulo: "Santa Missa",
   missaTexto: "Confira os dias e horários das missas na Matriz e na Capela.",
-  missaHorario: "Paroquia: \nDomingos 07h30 | 10h | 18h\nQuarta-Feira: 19h\nCapela:\nDomingo: 07h30 às 19h30\nTerça-feira: 19h\nSábado: 19h ",
+  missaHorario: "<strong>Paróquia:</strong>\nDomingos 07h30 | 10h | 18h\nQuarta-Feira: 19h\n<strong>Capela:</strong>\nDomingo: 07h30 às 19h30\nTerça-feira: 19h\nSábado: 19h",
   enderecoTitulo: "Endereços:",
   endereco: "Paroquia: QNN 30, Área Especial, Módulo A\nCapela: St. N EQNN 18/20, Área Especial",
   secretariaTitulo: "Atendimento paroquial",
