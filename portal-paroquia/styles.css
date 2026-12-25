@@ -41,12 +41,13 @@
 .hero-image {
   position: absolute;
   z-index: 1;
-  right: 9%;
-  top: 50%;
+  right: 10%;
+  top: 48%;
   transform: translateY(-50%);
-  width: min(36vw, 440px);
-  height: 500px;
+  width: min(30vw, 380px);
+  height: 440px;
   object-fit: contain;
+  object-position: center;
   filter: drop-shadow(0 12px 20px #00000025);
 }
 
